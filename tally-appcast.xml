@@ -6,29 +6,16 @@
     <description>Most recent changes to Tally</description>
     <language>en</language>
     <item>
-      <title>Version 0.1.0</title>
-      <link>https://sashay.dev/tally.html</link>
-      <sparkle:version>0.1.0</sparkle:version>
-      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-      <pubDate>Sun, 23 Nov 2026 15:00:00 +0000</pubDate>
+      <title>Version 0.1.1</title>
+      <link>https://sashay.dev/</link>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <pubDate>Tue, 01 Dec 2026 14:43:36 +0000</pubDate>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://sashay.dev/download/Tally-0.1.0.zip"
-        sparkle:edSignature="G2BG1l7TylXpNBeLuVTjtXsxwqos/SE8Oq0vEKsB8vLhuU/PBpXBH3BCDDECrAgFL2X+qrHR1LW94Q2VKoSwCg=="
-        length="3429262"
-        type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Version 0.0.1</title>
-      <link>https://sashay.dev/tally.html</link>
-      <sparkle:version>0.0.1</sparkle:version>
-      <sparkle:shortVersionString>0.0.1</sparkle:shortVersionString>
-      <pubDate>Sun, 22 Nov 2026 21:00:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://sashay.dev/download/Tally-0.0.1.zip"
-        sparkle:edSignature="/j5EOSx+kZvU5Fu2bxzhmjqob1zVC09odwdDcyx9aVXStrdZ+6SWPpYtRb0UsPbnYWrsu1mwUIOAzbNSrLcGCg=="
-        length="3393618"
+        url="https://sashay.dev/download/Tally-0.1.1.zip"
+        sparkle:edSignature="6XD1K5FCruci4cOM7LdCFwxg9OCRY3Sg2xftBQX0NuYlGmIiaMh9CF1L9zfUNYnsDEhl/b8qsveW9MDzMtowAA=="
+        length="3431338"
         type="application/octet-stream"/>
     </item>
   </channel>

@@ -6,94 +6,16 @@
     <description>Most recent changes to Align</description>
     <language>en</language>
     <item>
-      <title>Version 0.3.0</title>
+      <title>Version 0.3.1</title>
       <link>https://sashay.dev/align.html</link>
-      <sparkle:version>0.3.0</sparkle:version>
-      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
-      <pubDate>Sun, 23 Nov 2026 15:00:00 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <pubDate>Tue, 01 Dec 2026 14:40:46 +0000</pubDate>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://sashay.dev/download/Align-0.3.0.zip"
-        sparkle:edSignature="w/fg8AiSYsFXMqcBixh4G17NSNykJwtbItxMD+uARDLXEQBH0CJQsB/PVRTWB/yYPbBLKXzMJxTdkQZ89SSrDw=="
-        length="3394607"
-        type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Version 0.2.1</title>
-      <link>https://sashay.dev/align.html</link>
-      <sparkle:version>0.2.1</sparkle:version>
-      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
-      <pubDate>Sun, 23 Nov 2026 10:30:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://sashay.dev/download/Align-0.2.1.zip"
-        sparkle:edSignature="+wNtc6LFaTJVdNjHvGSsIlcd2SGdP4n8GLR31WjF5y8xkkZK6ZAeInRNMYTQsk87SN9mucuJEFmXo0isZWWPBg=="
-        length="3355116"
-        type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Version 0.2.0</title>
-      <link>https://sashay.dev/align.html</link>
-      <sparkle:version>0.2.0</sparkle:version>
-      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
-      <pubDate>Sun, 23 Nov 2026 09:30:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://sashay.dev/download/Align-0.2.0.zip"
-        sparkle:edSignature="rYijTU7rPf4t7AxT93RpnWLfz7fZBcH8VY0nbxLi1ZfyaldlaFINhTU0swoAxM0M3yEo3z1Phkummyp05i+HCA=="
-        length="3354634"
-        type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Version 0.0.4</title>
-      <link>https://sashay.dev/align.html</link>
-      <sparkle:version>0.0.4</sparkle:version>
-      <sparkle:shortVersionString>0.0.4</sparkle:shortVersionString>
-      <pubDate>Sun, 22 Nov 2026 12:30:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://sashay.dev/download/Align-0.0.4.zip"
-        sparkle:edSignature="Br5di6dXJwi32KGsTKPbNIQ/AFg76aPu5fSfNEG8wqnwfIpYopMJphoZmTMYlbGPxkwrgesB1jzwNyhuIi++BA=="
-        length="3286329"
-        type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Version 0.0.3</title>
-      <link>https://sashay.dev/align.html</link>
-      <sparkle:version>0.0.3</sparkle:version>
-      <sparkle:shortVersionString>0.0.3</sparkle:shortVersionString>
-      <pubDate>Sun, 22 Nov 2026 10:30:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://sashay.dev/download/Align-0.0.3.zip"
-        sparkle:edSignature="vHZyZ6yz/Xh55pB98KgHjcuRc5kwMcsZ11vV+lV4fK1d4QeqK14zdh6kvOWc+Sdy9C2rXJorceWUWY71mfGuCw=="
-        length="1389309"
-        type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Version 0.0.2</title>
-      <link>https://sashay.dev/align.html</link>
-      <sparkle:version>0.0.2</sparkle:version>
-      <sparkle:shortVersionString>0.0.2</sparkle:shortVersionString>
-      <pubDate>Sat, 21 Nov 2026 19:40:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://sashay.dev/download/Align-0.0.2.zip"
-        sparkle:edSignature="NqZOe0k/OAb9dhhfmxRISbikI/npv1TqYketnhsGUlpWbe5LQdFpC66bO5abwmb35MfQAqxQAgS4lCjW0CuaCg=="
-        length="2040980"
-        type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Version 0.0.1</title>
-      <link>https://sashay.dev/align.html</link>
-      <sparkle:version>0.0.1</sparkle:version>
-      <sparkle:shortVersionString>0.0.1</sparkle:shortVersionString>
-      <pubDate>Sat, 21 Nov 2026 14:30:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://sashay.dev/download/Align-0.0.1.zip"
-        sparkle:edSignature="UvSTUhjzlzRn0Jts6yjvRaBlr06/Kftx5aPFSPImSlfmsmbgqePE92j+qkYLqmwpoIM4AqEA8juaKq1bwOVICQ=="
-        length="2042476"
+        url="https://sashay.dev/download/Align-0.3.1.zip"
+        sparkle:edSignature="fmlhJIh6o3NChDgGjsUQvn61JrF6ADY+xO6T2O+Z89SiJieb2MCUpcHwNVI/fMmtJu9zbamvV3pyEtftL1lYAw=="
+        length="3395544"
         type="application/octet-stream"/>
     </item>
   </channel>

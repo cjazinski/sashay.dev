@@ -6,55 +6,16 @@
     <description>Most recent changes to Flow</description>
     <language>en</language>
     <item>
-      <title>Version 0.1.0</title>
-      <link>https://sashay.dev/flow.html</link>
-      <sparkle:version>0.1.0</sparkle:version>
-      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-      <pubDate>Sun, 23 Nov 2026 15:00:00 +0000</pubDate>
+      <title>Version 0.1.1</title>
+      <link>https://sashay.dev/</link>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <pubDate>Tue, 01 Dec 2026 14:41:55 +0000</pubDate>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://sashay.dev/download/Flow-0.1.0.zip"
-        sparkle:edSignature="HF/amtKMD1pn4A5cmJ//s4pIxpoq6CHH3OKNq1Xf4qp4eEm9/pAPmQyw6uEa7jLIXyeMMyuHDWCT3M95q/5BCQ=="
-        length="3362175"
-        type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Version 0.0.3</title>
-      <link>https://sashay.dev/flow.html</link>
-      <sparkle:version>0.0.3</sparkle:version>
-      <sparkle:shortVersionString>0.0.3</sparkle:shortVersionString>
-      <pubDate>Sun, 22 Nov 2026 12:30:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://sashay.dev/download/Flow-0.0.3.zip"
-        sparkle:edSignature="6+GSZ6vwtfcW8G323OdBG5VLiqQwVdJdH+4McLMAi93r782p5rFNyH+oTOHi6ZTW59vpSnWli4Ls+SeGFeYkBg=="
-        length="3332356"
-        type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Version 0.0.2</title>
-      <link>https://sashay.dev/flow.html</link>
-      <sparkle:version>0.0.2</sparkle:version>
-      <sparkle:shortVersionString>0.0.2</sparkle:shortVersionString>
-      <pubDate>Sun, 22 Nov 2026 10:30:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://sashay.dev/download/Flow-0.0.2.zip"
-        sparkle:edSignature="rnYeiudALCQuYVLtIUZ+ssquO1jFIOHC6Bqaq+XD5FsLywCcgiJ+9csjkBuCw3s4/RNa6NMy8pDrF5VI+MwWBQ=="
-        length="1462453"
-        type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Version 0.0.1</title>
-      <link>https://sashay.dev/flow.html</link>
-      <sparkle:version>0.0.1</sparkle:version>
-      <sparkle:shortVersionString>0.0.1</sparkle:shortVersionString>
-      <pubDate>Sat, 21 Nov 2026 14:30:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://sashay.dev/download/Flow-0.0.1.zip"
-        sparkle:edSignature="PXGwN8r7VfEDSgAbjrvQ8zjy75mF7dmpVZy0AIb4ldSruOt2tWkdosSsu14VRQOpvaCa/K4zgR9UEaaoG7vvAQ=="
-        length="2045342"
+        url="https://sashay.dev/download/Flow-0.1.1.zip"
+        sparkle:edSignature="dS3YnI6RVZfe51IH97Gr338YE/QxAyiO/cS6u/9ddy1KQi8KWhfOXECFYpHwFuEU4oWskVfK+r48a52eGyVOBg=="
+        length="3382621"
         type="application/octet-stream"/>
     </item>
   </channel>

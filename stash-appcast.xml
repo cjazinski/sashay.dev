@@ -6,68 +6,16 @@
     <description>Most recent changes to Stash</description>
     <language>en</language>
     <item>
-      <title>Version 0.3.0</title>
-      <link>https://sashay.dev/stash.html</link>
-      <sparkle:version>0.3.0</sparkle:version>
-      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
-      <pubDate>Sun, 23 Nov 2026 15:00:00 +0000</pubDate>
+      <title>Version 0.3.1</title>
+      <link>https://sashay.dev/</link>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <pubDate>Tue, 01 Dec 2026 14:43:03 +0000</pubDate>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://sashay.dev/download/Stash-0.3.0.zip"
-        sparkle:edSignature="/IKMqlyf+4IFld+a4oPBZLmo4h4Hb4NB6pXQ2tW+BsgsuQT1SS7wNWp0pNWurXv6gvm4rJa8r2jMbWT/LJTlBw=="
-        length="3456468"
-        type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Version 0.2.0</title>
-      <link>https://sashay.dev/stash.html</link>
-      <sparkle:version>0.2.0</sparkle:version>
-      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
-      <pubDate>Sun, 22 Nov 2026 19:30:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://sashay.dev/download/Stash-0.2.0.zip"
-        sparkle:edSignature="2SfwgvaTnucx92IyQIbKmBxbzIsN5F28ISEO9QjNeyhtiHwmSkiSiUA6KM8zxK7c/jY2lTtRXXObF88NynZCDw=="
-        length="3436304"
-        type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Version 0.1.2</title>
-      <link>https://sashay.dev/stash.html</link>
-      <sparkle:version>0.1.2</sparkle:version>
-      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
-      <pubDate>Sun, 22 Nov 2026 12:30:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://sashay.dev/download/Stash-0.1.2.zip"
-        sparkle:edSignature="/eMRtqerrFDvUnpY4fS7Q3NNfOl6GfzBlcbBdMe9q+g4dPfmXLhuts+pzd3YPHwgO/sQuFe68KhZgRALLoP5BA=="
-        length="3420482"
-        type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Version 0.1.1</title>
-      <link>https://sashay.dev/stash.html</link>
-      <sparkle:version>0.1.1</sparkle:version>
-      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
-      <pubDate>Sun, 22 Nov 2026 10:30:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://sashay.dev/download/Stash-0.1.1.zip"
-        sparkle:edSignature="CZv/AJxa7B/K/05vgGKznYS25eGhtmBk1gfmkJyDNpASJUvEybDyOlH1IAk3k3zRJ9rYhv85lz/GZ5/HdImSDQ=="
-        length="1496711"
-        type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Version 0.1.0</title>
-      <link>https://sashay.dev/stash.html</link>
-      <sparkle:version>0.1.0</sparkle:version>
-      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-      <pubDate>Sat, 21 Nov 2026 14:30:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://sashay.dev/download/Stash-0.1.0.zip"
-        sparkle:edSignature="v5Y435Vwy/LRk966oLPVTFuoVI0S7KegJLmjk3BKYXQcRo+JcKso/95a+AnVmB3f9dRTCKFDZT9lIHAd8kx2DA=="
-        length="2083152"
+        url="https://sashay.dev/download/Stash-0.3.1.zip"
+        sparkle:edSignature="DDSEqMiizKciCyt2eYkbeGDgz8nysU9vqbJeGGazyYiWwK7QKIr2o8ssOc+JhHldrXfwABma1OSKx3mBVWedCg=="
+        length="3465501"
         type="application/octet-stream"/>
     </item>
   </channel>

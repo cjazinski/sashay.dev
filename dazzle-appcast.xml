@@ -6,55 +6,16 @@
     <description>Most recent changes to Dazzle</description>
     <language>en</language>
     <item>
-      <title>Version 0.1.0</title>
+      <title>Version 0.1.1</title>
       <link>https://sashay.dev/dazzle.html</link>
-      <sparkle:version>0.1.0</sparkle:version>
-      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-      <pubDate>Sun, 23 Nov 2026 15:00:00 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <pubDate>Tue, 01 Dec 2026 14:41:21 +0000</pubDate>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://sashay.dev/download/Dazzle-0.1.0.zip"
-        sparkle:edSignature="YkRP8VuGvyz3OMGEvzdHy3frH6LqkL7wvdFAk9ytDIsoMwkTUaq99AsAgejupy9Ya4N2B1+Ef7so0+gUdrYPBA=="
-        length="3545658"
-        type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Version 0.0.3</title>
-      <link>https://sashay.dev/dazzle.html</link>
-      <sparkle:version>0.0.3</sparkle:version>
-      <sparkle:shortVersionString>0.0.3</sparkle:shortVersionString>
-      <pubDate>Sun, 22 Nov 2026 12:30:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://sashay.dev/download/Dazzle-0.0.3.zip"
-        sparkle:edSignature="jn6RPQjrb2WUScfs3xKm55SQyhVZm2L4bInCDnRuGk/FTmtvvolutRHX/cOSt5r5O4z4uR/+wWSEJGGTpCeiAQ=="
-        length="3510802"
-        type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Version 0.0.2</title>
-      <link>https://sashay.dev/dazzle.html</link>
-      <sparkle:version>0.0.2</sparkle:version>
-      <sparkle:shortVersionString>0.0.2</sparkle:shortVersionString>
-      <pubDate>Sun, 22 Nov 2026 10:30:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://sashay.dev/download/Dazzle-0.0.2.zip"
-        sparkle:edSignature="ZoYW6g/UHx5PCPfHOgegbYZSfCAKvtekzSjsuLL4Rh2PAt+xxaeib51YCcU8F+qmnFkKD1JVM1LT7vEVq+OOBw=="
-        length="1581167"
-        type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>Version 0.0.1</title>
-      <link>https://sashay.dev/dazzle.html</link>
-      <sparkle:version>0.0.1</sparkle:version>
-      <sparkle:shortVersionString>0.0.1</sparkle:shortVersionString>
-      <pubDate>Sat, 21 Nov 2026 14:30:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://sashay.dev/download/Dazzle-0.0.1.zip"
-        sparkle:edSignature="5VDhcKgM9HPQGiO0uAs+TryZO/wYzcGB0A2bkrpGuFEBDYhBxsgTGBoO10GkoYX25dscm7MeQj+hfo2E3Ew7CQ=="
-        length="2060611"
+        url="https://sashay.dev/download/Dazzle-0.1.1.zip"
+        sparkle:edSignature="JFx1t1qSBB737szLCQHpWPEOj1/U8fyZndWts6/NoSe47X1qcz1dJ3V/0JDExxHOrCP8x0C9psx62FUaPDQjBA=="
+        length="3540466"
         type="application/octet-stream"/>
     </item>
   </channel>
