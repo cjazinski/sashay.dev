@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
+    <item>
+      <title>Version 0.1.2</title>
+      <link>https://sashay.dev/tally.html</link>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <pubDate>Thu, 03 Dec 2026 16:28:23 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://sashay.dev/download/Tally-0.1.2.zip"
+        sparkle:edSignature="w9P1dvhW6dvOMXuZrJ0arV5+WZI6BMbNBad3fmubYrxiNCvXnaDF2M8KTZoOlTXRwwRUevMPj7H9ZAG1URUzCw=="
+        length=""
+        type="application/octet-stream"/>
+    </item>
+
     <title>Tally Release Notes</title>
     <link>https://sashay.dev/tally-appcast.xml</link>
     <description>Most recent changes to Tally</description>

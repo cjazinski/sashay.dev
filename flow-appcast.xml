@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
+    <item>
+      <title>Version 0.1.2</title>
+      <link>https://sashay.dev/flow.html</link>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <pubDate>Thu, 03 Dec 2026 16:28:21 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://sashay.dev/download/Flow-0.1.2.zip"
+        sparkle:edSignature="bl5C4g9ywTa36cGzSg8kGIEwyHd9o2HcrcS//xBOcd8t1T13H82JRnM3f0SYVapcd4bzDwQfA4Lnja9vuu5ODw=="
+        length=""
+        type="application/octet-stream"/>
+    </item>
+
     <title>Flow Release Notes</title>
     <link>https://sashay.dev/flow-appcast.xml</link>
     <description>Most recent changes to Flow</description>
