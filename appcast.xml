@@ -2,6 +2,20 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <item>
+      <title>Version 0.5.4</title>
+      <link>https://sashay.dev/</link>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>0.5.4</sparkle:shortVersionString>
+      <pubDate>Tue, 08 Dec 2026 14:39:57 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://sashay.dev/download/Sashay-0.5.4.zip"
+        sparkle:edSignature="jcWmEfuJFgiAzOu91AH3HXpD3a4xq9iN4wk/8oyzW0oRMUq+PvwkGyJY7R0n+HVEhwaL9wyMnq9orSrwEerJAg=="
+        length="3409560"
+        type="application/octet-stream"/>
+    </item>
+
+    <item>
       <title>Version 0.5.3</title>
       <link>https://sashay.dev/</link>
       <sparkle:version>31</sparkle:version>
